@@ -20,6 +20,6 @@ It is not affiliated with or endorsed by the RustDesk project.
 ## Build
 
 - macOS: `barun/build-mac.sh`
-- Windows: `barun/build-win.ps1`
+- Windows: `barun/build-win.ps1` (Flutter 3.24.5; applies `barun/windows.patch` first)
 
 Upstream build instructions: [docs/README-RustDesk.md](docs/README-RustDesk.md).
