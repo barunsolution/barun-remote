@@ -5,8 +5,7 @@ $ErrorActionPreference = 'Stop'
 
 # The released Windows build uses Flutter 3.24.5; a few files were changed for the newer
 # Flutter used on macOS, so put their Windows versions back first.
-git apply --reverse --check barun\windows.patch 2>$null
-if ($LASTEXITCODE) {
+if (-not (Select-String -Quiet -SimpleMatch 'google_fonts: ^6.2.1' flutter\pubspec.yaml)) {
     git apply barun\windows.patch
     if ($LASTEXITCODE) { throw 'barun\windows.patch does not apply' }
 }
